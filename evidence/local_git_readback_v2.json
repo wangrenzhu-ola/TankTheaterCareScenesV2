@@ -1,9 +1,10 @@
 {
   "schema_version": "tanktheater.v2.local_git_readback.v1",
-  "phase": "post_push_summary_refresh_pending_commit",
+  "phase": "post_push_final",
   "repo_path": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2",
-  "head_commit": "821db3db399872cd1934dae35a4eb67c7397177e",
+  "head_commit": "07c98318158e929e780fc81974a22be59d303615",
   "recent_commits": [
+    "07c9831 Refresh TankTheater v2 delivery summary",
     "821db3d Rewrite TankTheater Care Scenes v2 SwiftUI app",
     "29f9be5 Create TankTheater v2 workspace"
   ],

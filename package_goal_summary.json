@@ -11,8 +11,9 @@
   "github_public_repo_url": "https://github.com/wangrenzhu-ola/TankTheaterCareScenesV2",
   "xcodeproj_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes.xcodeproj",
   "branch": "main",
-  "source_commit": "821db3db399872cd1934dae35a4eb67c7397177e",
+  "source_commit": "07c98318158e929e780fc81974a22be59d303615",
   "commit_refs": [
+    "07c9831 Refresh TankTheater v2 delivery summary",
     "821db3d Rewrite TankTheater Care Scenes v2 SwiftUI app",
     "29f9be5 Create TankTheater v2 workspace"
   ],
@@ -103,7 +104,7 @@
   "ultraqa_status": "PASS",
   "ultraqa_scenario_matrix_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ultraqa_scenario_matrix_v2.json",
   "finalgate_not_used_reason": "User explicitly requested ordinary Agent + oh-my-codex ultraqa instead of FinalGateAgent.",
-  "release_commit": "821db3db399872cd1934dae35a4eb67c7397177e",
+  "release_commit": "07c98318158e929e780fc81974a22be59d303615",
   "github_pushed": true,
   "local_git_readback_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/local_git_readback_v2.json"
 }
