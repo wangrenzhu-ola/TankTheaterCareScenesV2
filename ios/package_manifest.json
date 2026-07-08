@@ -1,6 +1,10 @@
 {
   "app_name": "TankTheater Care Scenes v2",
   "platform": "iOS native SwiftUI",
-  "status": "workspace_created",
-  "package_goal_map_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-001-tanktheater-care-scenes/package_goal_map.md"
+  "xcodeproj": "TankTheaterCareScenes.xcodeproj",
+  "bundle_id": "com.tanktheater.carescenes",
+  "storekit_config": "TankTheaterCareScenes/StoreKit/TankTheaterCareScenes.storekit",
+  "privacy_manifest": "TankTheaterCareScenes/PrivacyInfo.xcprivacy",
+  "package_goal_map_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-001-tanktheater-care-scenes/package_goal_map.md",
+  "status": "stable_pass_pending_finalgate_readback"
 }

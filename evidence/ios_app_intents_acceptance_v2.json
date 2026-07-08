@@ -1,0 +1,8 @@
+{
+  "schema_version": "tanktheater.v2.ios_app_intents_acceptance.v1",
+  "status": "PASS",
+  "intent_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+  "no_autonomous_save": true,
+  "handoff_model": "writes pending editable draft title only; app store consumes it into draft; user must save manually",
+  "manual_fallback_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift"
+}

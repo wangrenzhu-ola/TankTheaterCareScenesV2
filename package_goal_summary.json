@@ -1,0 +1,103 @@
+{
+  "schema_version": "appfactory.package_goal_summary.v1",
+  "app_name": "TankTheater Care Scenes v2",
+  "package_goal_summary_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/package_goal_summary.json",
+  "package_goal_map_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-001-tanktheater-care-scenes/package_goal_map.md",
+  "product_goal_bundle_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-001-tanktheater-care-scenes",
+  "worker_status": "completed",
+  "repo_path": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2",
+  "source_repo_path": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2",
+  "repo_url": "https://github.com/wangrenzhu-ola/TankTheaterCareScenesV2",
+  "github_public_repo_url": "https://github.com/wangrenzhu-ola/TankTheaterCareScenesV2",
+  "xcodeproj_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes.xcodeproj",
+  "branch": "main",
+  "source_commit": "pending_commit",
+  "commit_refs": [],
+  "applied_skill_ids": [
+    "build-ios-apps",
+    "test-xcode",
+    "swiftui-ui-patterns",
+    "swiftui-view-refactor",
+    "taste-skill",
+    "ios-iap-implementation",
+    "ios-iap-acceptance",
+    "ios-privacy-implementation",
+    "ios-compliance-acceptance",
+    "ios_runtime_acceptance",
+    "ios-app-intents",
+    "creative-production"
+  ],
+  "implemented_requirement_ids": [
+    "REQ-CRUD-001",
+    "REQ-PERSIST-001",
+    "REQ-VIS-001",
+    "REQ-EMPTY-001",
+    "REQ-ERROR-001",
+    "REQ-PRIVACY-001",
+    "REQ-PREMIUM-001",
+    "REQ-AI-001",
+    "REQ-APPINTENT-001"
+  ],
+  "unresolved_requirement_ids": [],
+  "implemented_with_real_interaction": true,
+  "persistence_implemented": true,
+  "sample_data_only": false,
+  "static_ui_only": false,
+  "build_ios_apps_evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_list_v2.log",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_build_v2.log",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/source_shape_readback_v2.json"
+  ],
+  "test_xcode_evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_validator_v2.log"
+  ],
+  "xcode_runtime_result_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json",
+  "iap_evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ios_iap_acceptance_v2.json"
+  ],
+  "compliance_evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ios_compliance_acceptance_v2.json"
+  ],
+  "ios_app_intents_evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ios_app_intents_acceptance_v2.json",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift"
+  ],
+  "visual_asset_evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/visual_asset_evidence_v2.json",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png"
+  ],
+  "real_interaction_evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+  ],
+  "persistence_evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+  ],
+  "scenario_matrix_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/scenario_matrix_v2.json",
+  "real_acceptance_report_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/real_acceptance_report_v2.json",
+  "patchback_rounds": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/patchback_round_1_v2.json",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/patchback_round_2_v2.json",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/patchback_round_3_v2.json"
+  ],
+  "finalgate_rounds": [],
+  "final_status": "stable_pass_pending_commit",
+  "blockers": [],
+  "skill_evidence_refs": {
+    "skills/ios-iap-acceptance/SKILL.md": "ios-iap-acceptance",
+    "skills/ios-compliance-acceptance/SKILL.md": "ios-compliance-acceptance",
+    "skills/build-ios-apps/SKILL.md": "build-ios-apps",
+    "skills/test-xcode/SKILL.md": "test-xcode"
+  },
+  "ultraqa_report_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ultraqa_report_v2.json",
+  "ultraqa_status": "PASS",
+  "ultraqa_scenario_matrix_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ultraqa_scenario_matrix_v2.json",
+  "finalgate_not_used_reason": "User explicitly requested ordinary Agent + oh-my-codex ultraqa instead of FinalGateAgent."
+}

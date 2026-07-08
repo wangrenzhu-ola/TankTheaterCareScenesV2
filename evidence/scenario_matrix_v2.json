@@ -1,0 +1,264 @@
+{
+  "schema_version": "tanktheater.v2.scenario_matrix.v1",
+  "status": "PASS",
+  "requirements": [
+    {
+      "requirement_id": "REQ-CRUD-001",
+      "status": "PASS",
+      "coverage": [
+        "CareSceneStore.saveDraft/delete/edit",
+        "CareSceneStudioView",
+        "CareSceneDetailView"
+      ],
+      "source_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneEngine.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift"
+      ],
+      "test_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "runtime_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ]
+    },
+    {
+      "requirement_id": "REQ-PERSIST-001",
+      "status": "PASS",
+      "coverage": [
+        "CareSceneStore JSON file + UserDefaults draft/privacy",
+        "testDraftPersistsBeforeSave",
+        "testStoreCreatesEditsDeletesAndPersists"
+      ],
+      "source_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneEngine.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift"
+      ],
+      "test_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "runtime_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ]
+    },
+    {
+      "requirement_id": "REQ-VIS-001",
+      "status": "PASS",
+      "coverage": [
+        "TankStageCard",
+        "CueBadge",
+        "ComparisonStrip",
+        "visual screenshot"
+      ],
+      "source_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneEngine.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift"
+      ],
+      "test_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "runtime_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ]
+    },
+    {
+      "requirement_id": "REQ-EMPTY-001",
+      "status": "PASS",
+      "coverage": [
+        "EmptyCareSceneCard Start your first Care Scene."
+      ],
+      "source_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneEngine.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift"
+      ],
+      "test_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "runtime_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ]
+    },
+    {
+      "requirement_id": "REQ-ERROR-001",
+      "status": "PASS",
+      "coverage": [
+        "Preview save failure banner",
+        "StoreKit fallback copy",
+        "Manual fallback sheet"
+      ],
+      "source_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneEngine.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift"
+      ],
+      "test_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "runtime_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ]
+    },
+    {
+      "requirement_id": "REQ-PRIVACY-001",
+      "status": "PASS",
+      "coverage": [
+        "PrivacyBoundaryView",
+        "PrivacyInfo.xcprivacy",
+        "delete local data"
+      ],
+      "source_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneEngine.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift"
+      ],
+      "test_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "runtime_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ]
+    },
+    {
+      "requirement_id": "REQ-PREMIUM-001",
+      "status": "PASS",
+      "coverage": [
+        "PremiumPolicy",
+        "PaywallView",
+        "locked stage themes/history/export"
+      ],
+      "source_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneEngine.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift"
+      ],
+      "test_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "runtime_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ]
+    },
+    {
+      "requirement_id": "REQ-AI-001",
+      "status": "PASS",
+      "coverage": [
+        "ManualSuggestionSheet",
+        "no API keys",
+        "editable/skippable suggestion"
+      ],
+      "source_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneEngine.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift"
+      ],
+      "test_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "runtime_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ]
+    },
+    {
+      "requirement_id": "REQ-APPINTENT-001",
+      "status": "PASS",
+      "coverage": [
+        "DraftCareSceneIntent pending draft handoff no autonomous save"
+      ],
+      "source_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneEngine.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift"
+      ],
+      "test_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "runtime_refs": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ]
+    }
+  ]
+}

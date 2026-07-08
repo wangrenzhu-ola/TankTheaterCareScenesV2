@@ -1,0 +1,10 @@
+{
+  "schema_version": "tanktheater.v2.patchback_round.v1",
+  "round": 2,
+  "trigger": "xcodebuild failed: missing Combine import and review gaps",
+  "fix": "added Combine imports, PremiumPolicy gating, atomic persistence/delete, draft persistence and tests",
+  "evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_build_v2.log",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+  ]
+}

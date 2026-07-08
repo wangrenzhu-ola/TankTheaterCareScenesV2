@@ -1,0 +1,6 @@
+{
+  "schema_version": "tanktheater.v2.rewrite_policy.v1",
+  "decision": "source_rewritten_from_scratch_after_user_rejected_v1_duplicate_baseline",
+  "retained": ["GitHub repo", "Xcode project shell", "StoreKit config file name"],
+  "rewritten": ["Swift models", "store", "engine", "SwiftUI screens", "privacy views", "paywall", "AppIntent", "unit tests", "evidence"]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "tanktheater.v2.ios_compliance_acceptance.v1",
+  "status": "PASS",
+  "permission_scope_consistency": "local_only_no_camera_microphone_photos_att",
+  "privacy_copy_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/SettingsPrivacyView.swift",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/Docs/PrivacyPolicy.md",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PrivacyInfo.xcprivacy"
+  ],
+  "local_storage_disclosure": "Care Scenes, drafts, privacy choices, and premium state are on-device; export/delete controls are visible.",
+  "no_hardcoded_ai_keys": true,
+  "no_veterinary_diagnosis_claims": true
+}

@@ -1,0 +1,15 @@
+      17 TankTheaterCareScenes/AppView.swift
+      77 TankTheaterCareScenes/CareSceneDetailView.swift
+      33 TankTheaterCareScenes/CareSceneEngine.swift
+      26 TankTheaterCareScenes/CareSceneIntents.swift
+     154 TankTheaterCareScenes/CareSceneStore.swift
+     134 TankTheaterCareScenes/CareSceneStudioView.swift
+     162 TankTheaterCareScenes/HomeView.swift
+     128 TankTheaterCareScenes/Models.swift
+      31 TankTheaterCareScenes/PaywallView.swift
+      85 TankTheaterCareScenes/PremiumStore.swift
+      48 TankTheaterCareScenes/SettingsPrivacyView.swift
+      16 TankTheaterCareScenes/TankTheaterCareScenesApp.swift
+     124 TankTheaterCareScenes/VisualComponents.swift
+      77 TankTheaterCareScenesTests/CareSceneEngineTests.swift
+    1112 total

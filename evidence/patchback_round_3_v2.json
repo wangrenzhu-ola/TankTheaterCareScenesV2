@@ -1,0 +1,11 @@
+{
+  "schema_version": "tanktheater.v2.patchback_round.v1",
+  "round": 3,
+  "trigger": "ordinary Agent UltraQA BLOCK: edit ID not preserved, multiple-tank gating missing, git evidence pending",
+  "fix": "preserved record id on edit, added Premium multiple-tank gating, added regression tests, pending commit/readback refresh",
+  "evidence_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStore.swift",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/Models.swift"
+  ]
+}

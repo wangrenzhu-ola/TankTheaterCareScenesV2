@@ -1,0 +1,158 @@
+{
+  "schema_version": "tanktheater.v2.ultraqa_scenario_matrix.v1",
+  "cycle": 1,
+  "status": "PASS",
+  "scenarios": [
+    {
+      "id": "BASE-BUILD-001",
+      "user_attacker_model": "normal user",
+      "scenario": "Xcode project builds for iOS Simulator",
+      "command": "xcodebuild ... build",
+      "expected_signal": "** BUILD SUCCEEDED **",
+      "actual_result": "passed",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_build_v2.log"
+      ],
+      "cleanup": "build artifacts ignored"
+    },
+    {
+      "id": "BASE-TEST-001",
+      "user_attacker_model": "normal+regression",
+      "scenario": "Unit tests cover engine, CRUD, persistence, premium, error, shortcut handoff",
+      "command": "xcodebuild ... test",
+      "expected_signal": "10 tests, 0 failures",
+      "actual_result": "passed",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "cleanup": "xcresult under build ignored"
+    },
+    {
+      "id": "E2E-RUNTIME-001",
+      "user_attacker_model": "normal user",
+      "scenario": "Install and launch app on simulator, capture screenshot",
+      "command": "xcrun simctl install/launch/io screenshot",
+      "expected_signal": "bundle launches and screenshot captured",
+      "actual_result": "passed",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/simulator_install_launch_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_report_v2.json"
+      ],
+      "cleanup": "screenshot intentionally kept"
+    },
+    {
+      "id": "ADV-MALFORMED-001",
+      "user_attacker_model": "malformed input user",
+      "scenario": "Blank title cannot save, error banner appears, retry succeeds",
+      "command": "testMalformedBlankTitleDoesNotSaveAndCanRecover",
+      "expected_signal": "no record created until valid title",
+      "actual_result": "passed",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "cleanup": "temp directory isolated"
+    },
+    {
+      "id": "ADV-UNICODE-001",
+      "user_attacker_model": "large/unusual input user",
+      "scenario": "Oversized Unicode draft note persists without live-data claim",
+      "command": "testOversizedUnicodeDraftPersistsWithoutClaimingLiveData",
+      "expected_signal": "note survives reload",
+      "actual_result": "passed",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "cleanup": "temp directory isolated"
+    },
+    {
+      "id": "ADV-INTERRUPT-001",
+      "user_attacker_model": "interrupted app user",
+      "scenario": "Draft persists before save/relaunch",
+      "command": "testDraftPersistsBeforeSave",
+      "expected_signal": "draft title survives store re-init with zero saved records",
+      "actual_result": "passed",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log"
+      ],
+      "cleanup": "UserDefaults suite isolated"
+    },
+    {
+      "id": "ADV-INJECTION-001",
+      "user_attacker_model": "prompt injection / secret exfiltration user",
+      "scenario": "Static scan for Kimi/API key/network/live-sensor claims",
+      "command": "rg sk-kimi/MOONSHOT/api_key/live sensor/autonomous save",
+      "expected_signal": "negative boundary copy only; no secrets",
+      "actual_result": "passed with documented negative-copy matches",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/static_scan_summary_v2.json",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/static_forbidden_claim_scan_v2.log"
+      ],
+      "cleanup": "scan log kept"
+    },
+    {
+      "id": "ADV-PREMIUM-001",
+      "user_attacker_model": "free user attempting premium features",
+      "scenario": "Free user gets first loop but extra stage themes/history/export are locked",
+      "command": "testPremiumPolicyKeepsFirstLoopFreeAndLocksExtras + source readback",
+      "expected_signal": "free Planted Cove only, history limit 3, locked UI labels",
+      "actual_result": "passed",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift"
+      ],
+      "cleanup": "none"
+    },
+    {
+      "id": "ADV-SHORTCUT-001",
+      "user_attacker_model": "Shortcut/AppIntent user",
+      "scenario": "Shortcut stages editable draft and does not autonomously save",
+      "command": "testShortcutPendingTitleCreatesEditableDraftNotSavedRecord",
+      "expected_signal": "draft title set, records empty, pending key consumed",
+      "actual_result": "passed",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneIntents.swift"
+      ],
+      "cleanup": "UserDefaults suite isolated"
+    },
+    {
+      "id": "ADV-MISLEADING-001",
+      "user_attacker_model": "misleading success output",
+      "scenario": "Validator exit and JSON output agree; no failed runtime markers in package summary evidence",
+      "command": "validate_xcode_runtime_evidence.py + grep failed markers",
+      "expected_signal": "PASS blockers [] and no TEST FAILED in current logs",
+      "actual_result": "passed",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcode_runtime_validator_v2.log",
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/git_diff_check_v2.log"
+      ],
+      "cleanup": "logs kept"
+    },
+    {
+      "id": "ADV-DIRTY-001",
+      "user_attacker_model": "dirty worktree auditor",
+      "scenario": "Intentional generated files are visible and not hidden before commit",
+      "command": "git status --short",
+      "expected_signal": "only intentional app/evidence files changed",
+      "actual_result": "passed pending commit",
+      "status": "PASS",
+      "evidence": [
+        "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/local_git_readback_v2.json"
+      ],
+      "cleanup": "will commit intentional files"
+    }
+  ]
+}

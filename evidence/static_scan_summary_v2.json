@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "raw_scan_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/static_forbidden_claim_scan_v2.log",
+  "note": "matches are negative boundary copy only; no secrets or live capability claims found"
+}

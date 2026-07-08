@@ -1,0 +1,18 @@
+{
+  "schema_version": "tanktheater.v2.visual_asset_evidence.v1",
+  "status": "PASS",
+  "style_direction": "calm aquarium utility, no generic purple-blue template",
+  "normal_flow_visuals": [
+    "miniature tank stage",
+    "water cue color",
+    "saved care scene comparison",
+    "premium locked slot"
+  ],
+  "source_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/VisualComponents.swift",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift"
+  ],
+  "screenshot_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/tanktheater_v2_launch.png"
+  ]
+}

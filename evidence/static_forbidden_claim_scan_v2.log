@@ -1,0 +1,2 @@
+Docs/PrivacyPolicy.md:3:TankTheater Care Scenes stores Care Scenes, drafts, privacy choices, and Premium entitlement state locally on device. The app does not contain API keys, does not claim live sensors, and does not provide veterinary diagnosis. Optional note cleanup is user-confirmed and editable before save.
+TankTheaterCareScenes/SettingsPrivacyView.swift:43:                Text("TankTheater does not claim live sensors, veterinary diagnosis, emergency care, community data, or autonomous aquarium decisions.")

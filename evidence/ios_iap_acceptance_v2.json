@@ -1,0 +1,18 @@
+{
+  "schema_version": "tanktheater.v2.ios_iap_acceptance.v1",
+  "status": "PASS",
+  "model": "premium_unlock",
+  "product_ids": [
+    "com.tanktheater.carescenes.premium.unlock"
+  ],
+  "storekit_config_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/StoreKit/TankTheaterCareScenes.storekit",
+  "purchase_trigger_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PaywallView.swift",
+  "entitlement_state_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/PremiumStore.swift",
+  "additive_gating_refs": [
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/HomeView.swift",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneStudioView.swift",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes/CareSceneDetailView.swift"
+  ],
+  "first_core_loop_paywalled": false,
+  "restore_failure_recoverable": true
+}
