@@ -11,8 +11,11 @@
   "github_public_repo_url": "https://github.com/wangrenzhu-ola/TankTheaterCareScenesV2",
   "xcodeproj_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes.xcodeproj",
   "branch": "main",
-  "source_commit": "pending_commit",
-  "commit_refs": [],
+  "source_commit": "821db3db399872cd1934dae35a4eb67c7397177e",
+  "commit_refs": [
+    "821db3d Rewrite TankTheater Care Scenes v2 SwiftUI app",
+    "29f9be5 Create TankTheater v2 workspace"
+  ],
   "applied_skill_ids": [
     "build-ios-apps",
     "test-xcode",
@@ -88,7 +91,7 @@
     "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/patchback_round_3_v2.json"
   ],
   "finalgate_rounds": [],
-  "final_status": "stable_pass_pending_commit",
+  "final_status": "stable_pass",
   "blockers": [],
   "skill_evidence_refs": {
     "skills/ios-iap-acceptance/SKILL.md": "ios-iap-acceptance",
@@ -99,5 +102,8 @@
   "ultraqa_report_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ultraqa_report_v2.json",
   "ultraqa_status": "PASS",
   "ultraqa_scenario_matrix_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ultraqa_scenario_matrix_v2.json",
-  "finalgate_not_used_reason": "User explicitly requested ordinary Agent + oh-my-codex ultraqa instead of FinalGateAgent."
+  "finalgate_not_used_reason": "User explicitly requested ordinary Agent + oh-my-codex ultraqa instead of FinalGateAgent.",
+  "release_commit": "821db3db399872cd1934dae35a4eb67c7397177e",
+  "github_pushed": true,
+  "local_git_readback_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/local_git_readback_v2.json"
 }
