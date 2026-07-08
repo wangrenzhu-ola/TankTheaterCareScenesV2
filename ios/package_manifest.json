@@ -6,5 +6,8 @@
   "storekit_config": "TankTheaterCareScenes/StoreKit/TankTheaterCareScenes.storekit",
   "privacy_manifest": "TankTheaterCareScenes/PrivacyInfo.xcprivacy",
   "package_goal_map_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-001-tanktheater-care-scenes/package_goal_map.md",
-  "status": "stable_pass_pending_finalgate_readback"
+  "status": "stable_pass_ultraqa_verified",
+  "acceptance_mode": "ordinary_agent_plus_oh_my_codex_ultraqa",
+  "finalgate_used": false,
+  "minimum_deployment_policy": "Uses the Xcode-generated minimum deployment target for this Xcode install; project currently sets IPHONEOS_DEPLOYMENT_TARGET=26.0 and builds with Xcode 26.6 / iOS SDK 26.5."
 }

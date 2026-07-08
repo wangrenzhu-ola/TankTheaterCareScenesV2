@@ -1,0 +1,28 @@
+{
+  "schema_version": "tanktheater.v2.minimum_deployment_evidence.v1",
+  "xcode_version": [
+    "Xcode 26.6",
+    "Build version 17F113"
+  ],
+  "iphoneos_deployment_targets": [
+    "26.0"
+  ],
+  "selected_policy": "Minimum Deployments according to the Xcode project template / installed Xcode baseline; no higher manual app-only deployment override was introduced.",
+  "sdk_excerpt": [
+    "iOS SDKs:",
+    "\tiOS 26.5                      \t-sdk iphoneos26.5",
+    "iOS Simulator SDKs:",
+    "\tSimulator - iOS 26.5          \t-sdk iphonesimulator26.5",
+    "tvOS Simulator SDKs:",
+    "\tSimulator - tvOS 26.5         \t-sdk appletvsimulator26.5",
+    "visionOS Simulator SDKs:",
+    "\tSimulator - visionOS 26.5     \t-sdk xrsimulator26.5",
+    "watchOS Simulator SDKs:",
+    "\tSimulator - watchOS 26.5      \t-sdk watchsimulator26.5"
+  ],
+  "runtime_excerpt": [
+    "iOS 26.4 (26.4.1 - 23E254a) - com.apple.CoreSimulator.SimRuntime.iOS-26-4",
+    "iOS 26.5 (26.5 - 23F77) - com.apple.CoreSimulator.SimRuntime.iOS-26-5"
+  ],
+  "result": "PASS"
+}

@@ -4,5 +4,9 @@
   "cycles": 1,
   "scenario_matrix_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ultraqa_scenario_matrix_v2.json",
   "report_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ultraqa_report_v2.md",
-  "blockers": []
+  "blockers": [],
+  "acceptance_mode": "ordinary_agent_plus_oh_my_codex_ultraqa",
+  "finalgate_used": false,
+  "metadata_refresh": "stale pending/dirty wording removed; clean pushed state is verified by final git commands",
+  "minimum_deployment_evidence_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/minimum_deployment_xcode_v2.json"
 }

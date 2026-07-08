@@ -11,8 +11,9 @@
   "github_public_repo_url": "https://github.com/wangrenzhu-ola/TankTheaterCareScenesV2",
   "xcodeproj_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/TankTheaterCareScenes.xcodeproj",
   "branch": "main",
-  "source_commit": "07c98318158e929e780fc81974a22be59d303615",
+  "source_commit": "origin/main",
   "commit_refs": [
+    "ddcee06 Finalize TankTheater v2 readback refs",
     "07c9831 Refresh TankTheater v2 delivery summary",
     "821db3d Rewrite TankTheater Care Scenes v2 SwiftUI app",
     "29f9be5 Create TankTheater v2 workspace"
@@ -50,7 +51,8 @@
   "build_ios_apps_evidence_refs": [
     "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_list_v2.log",
     "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_build_v2.log",
-    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/source_shape_readback_v2.json"
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/source_shape_readback_v2.json",
+    "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/minimum_deployment_xcode_v2.json"
   ],
   "test_xcode_evidence_refs": [
     "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/xcodebuild_test_v2.log",
@@ -104,7 +106,13 @@
   "ultraqa_status": "PASS",
   "ultraqa_scenario_matrix_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/ultraqa_scenario_matrix_v2.json",
   "finalgate_not_used_reason": "User explicitly requested ordinary Agent + oh-my-codex ultraqa instead of FinalGateAgent.",
-  "release_commit": "07c98318158e929e780fc81974a22be59d303615",
+  "release_commit": "origin/main",
   "github_pushed": true,
-  "local_git_readback_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/local_git_readback_v2.json"
+  "local_git_readback_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/local_git_readback_v2.json",
+  "current_pushed_head_before_final_metadata_refresh": "ddcee06330b08adbcb4bc8544283b9e5dc2055a8",
+  "acceptance_mode": "ordinary_agent_plus_oh_my_codex_ultraqa",
+  "minimum_deployment_evidence_ref": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2/evidence/minimum_deployment_xcode_v2.json",
+  "metadata_refresh_note": "source_commit/release_commit intentionally use the pushed branch ref because a committed metadata file cannot contain its own future git hash; the final delivery report and git log provide the exact pushed HEAD.",
+  "source_code_commit_before_metadata_refresh": "ddcee06330b08adbcb4bc8544283b9e5dc2055a8",
+  "final_delivery_head_ref": "origin/main"
 }

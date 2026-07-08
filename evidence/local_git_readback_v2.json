@@ -1,15 +1,21 @@
 {
-  "schema_version": "tanktheater.v2.local_git_readback.v1",
-  "phase": "post_push_final",
+  "schema_version": "tanktheater.v2.local_git_readback.v2",
+  "phase": "metadata_refresh_before_final_commit",
   "repo_path": "/Users/wangrenzhu/work/AI-Infra/standalone-repos/TankTheaterCareScenesV2",
-  "head_commit": "07c98318158e929e780fc81974a22be59d303615",
-  "recent_commits": [
+  "observed_head_commit_before_metadata_refresh": "ddcee06330b08adbcb4bc8544283b9e5dc2055a8",
+  "observed_origin_main_commit_before_metadata_refresh": "ddcee06330b08adbcb4bc8544283b9e5dc2055a8",
+  "head_equals_origin_main_before_metadata_refresh": true,
+  "recent_commits_before_metadata_refresh": [
+    "ddcee06 Finalize TankTheater v2 readback refs",
     "07c9831 Refresh TankTheater v2 delivery summary",
     "821db3d Rewrite TankTheater Care Scenes v2 SwiftUI app",
     "29f9be5 Create TankTheater v2 workspace"
   ],
-  "status_short": [
+  "status_short_before_metadata_refresh": [
     "## main...origin/main"
   ],
-  "remote_url": "https://github.com/wangrenzhu-ola/TankTheaterCareScenesV2"
+  "remote_url": "git@github.com:wangrenzhu-ola/TankTheaterCareScenesV2.git",
+  "github_repo_url": "https://github.com/wangrenzhu-ola/TankTheaterCareScenesV2",
+  "github_visibility": "PUBLIC",
+  "final_commit_resolution_note": "This readback file is intentionally committed as metadata; the authoritative final commit is the pushed git HEAD listed in the final delivery report and git log after this metadata commit."
 }
